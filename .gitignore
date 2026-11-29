@@ -1,0 +1,15 @@
+# Rust build artifacts
+**/target/
+**/*.rs.bk
+*.pdb
+
+# Binaries & release staging
+*.exe
+dist/
+releases/
+
+# Local backups & OS clutter
+strix-ctl/backups/
+.DS_Store
+Thumbs.db
+*.log

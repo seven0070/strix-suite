@@ -1,0 +1,18 @@
+[package]
+name = "strix-box-win"
+version = "0.1.0"
+edition = "2021"
+description = "Windows PowerShell CLI bridge for strix-box native Linux OCI container engine"
+
+[workspace]
+
+[[bin]]
+name = "strix-box"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true
+panic = "abort"

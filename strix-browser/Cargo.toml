@@ -1,0 +1,19 @@
+[package]
+name = "strix-browser"
+version = "0.1.0"
+edition = "2021"
+description = "Custom lightweight Rust + WebView2 browser tuned for ASUS ROG Strix G16 (2560x1600 @ 240Hz, 16 GB RAM)"
+
+[workspace]
+
+[dependencies]
+tao = "0.30"
+wry = "0.47"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true

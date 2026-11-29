@@ -1,0 +1,17 @@
+[package]
+name = "strix-claude"
+version = "0.1.0"
+edition = "2021"
+description = "Standalone native Windows desktop app for Free Claude Code (FCC)"
+
+[workspace]
+
+[dependencies]
+tao = "0.30"
+wry = "0.47"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
